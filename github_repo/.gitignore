@@ -1,0 +1,20 @@
+# Données volumineuses (a ne pas commiter sur GitHub)
+*.csv
+Foliengiessen_Daten.zip
+csv_clean/
+csv_data/
+
+# Fichiers temporaires
+*.log
+*.tmp
+__pycache__/
+*.pyc
+
+# Fichiers Hadoop/Spark generes localement
+metastore_db/
+derby.log
+spark-warehouse/
+
+# OS
+.DS_Store
+Thumbs.db
